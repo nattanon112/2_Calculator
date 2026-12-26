@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/calculator.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <main class="calculator" aria-label="เครื่องคิดเลข">
+    <h1>Calculator</h1>
+    <output id="display" aria-live="polite" aria-label="ผลลัพธ์">0</output>
+    <div class="keys" id="keys">
+      <button type="button" data-key="clear">AC</button>
+      <button type="button" data-key="delete" aria-label="ลบตัวสุดท้าย">DEL</button>
+      <button type="button" data-key="negate" aria-label="เปลี่ยนเครื่องหมาย">±</button>
+      <button type="button" data-key="/" class="operator">÷</button>
+      <button type="button" data-key="7">7</button>
+      <button type="button" data-key="8">8</button>
+      <button type="button" data-key="9">9</button>
+      <button type="button" data-key="*" class="operator">×</button>
+      <button type="button" data-key="4">4</button>
+      <button type="button" data-key="5">5</button>
+      <button type="button" data-key="6">6</button>
+      <button type="button" data-key="-" class="operator">−</button>
+      <button type="button" data-key="1">1</button>
+      <button type="button" data-key="2">2</button>
+      <button type="button" data-key="3">3</button>
+      <button type="button" data-key="+" class="operator">+</button>
+      <button type="button" data-key="0" class="zero">0</button>
+      <button type="button" data-key=".">.</button>
+      <button type="button" data-key="=" class="operator">=</button>
+    </div>
+    <p>ใช้ปุ่มบนหน้าจอหรือคีย์บอร์ดได้</p>
+  </main>
+</body>
+</html>
